@@ -1,0 +1,3 @@
+# Minimal requirements for the starter project
+# Requirements for the Streamlit demo
+streamlit>=1.0
